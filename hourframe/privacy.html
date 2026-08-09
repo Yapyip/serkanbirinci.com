@@ -43,6 +43,19 @@
     permissions you grant on your device.
   </p>
 
+  <h4>Weather data and proxying</h4>
+
+  <p>
+    Weather requests made by HourFrame are proxied through the HourFrame web
+    service. The server forwards requests to third-party weather providers
+    (for example, MET Norway's <code>api.met.no</code>) and will fall back to
+    alternative services (such as Open-Meteo) if needed. The proxy is used to
+    avoid exposing API keys and to provide consistent responses. These
+    proxied requests are performed to fetch forecast data; we do not use them
+    to collect personal data beyond what is required to return weather
+    information.
+  </p>
+
   <h3>Third-Party Services</h3>
 
   <p>
